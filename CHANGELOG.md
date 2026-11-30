@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.2](https://github.com/PhyberApex/tegata/compare/v2.1.1...v2.1.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency vue-router to v5.5.3 ([#224](https://github.com/PhyberApex/tegata/issues/224)) ([b1243cd](https://github.com/PhyberApex/tegata/commit/b1243cd60206ed3fd4347830d0fe16d441a21417))
+* **deps:** update nest monorepo to v12.6.2 ([#221](https://github.com/PhyberApex/tegata/issues/221)) ([dd0d56b](https://github.com/PhyberApex/tegata/commit/dd0d56b3c66a8a876bdc27bc7526a7b1f8548afb))
+* **deps:** update nest monorepo to v12.6.3 ([#225](https://github.com/PhyberApex/tegata/issues/225)) ([b9c4a22](https://github.com/PhyberApex/tegata/commit/b9c4a22957c9483e85c88bd81c65bedc6f3db8e3))
+
 ## [2.1.1](https://github.com/PhyberApex/tegata/compare/v2.1.0...v2.1.1) (2026-11-24)
 
 
