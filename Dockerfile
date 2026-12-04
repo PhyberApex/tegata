@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
-FROM node:26-alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f AS frontend-build
+FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS frontend-build
 WORKDIR /app
 RUN npm install -g corepack && corepack enable
 COPY package.json pnpm-workspace.yaml pnpm-lock.yaml ./
@@ -16,7 +16,7 @@ COPY frontend/ frontend/
 RUN pnpm --filter @tegata/shared run build
 RUN pnpm --filter tegata-frontend run build
 
-FROM node:26-alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f AS backend-build
+FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS backend-build
 WORKDIR /app
 RUN apk add --no-cache python3 make g++
 RUN npm install -g corepack && corepack enable
@@ -39,7 +39,7 @@ RUN pnpm --filter tegata-backend run build
 RUN --mount=type=cache,id=pnpm-tegata,target=/root/.local/share/pnpm/store \
     pnpm --filter tegata-backend deploy --prod --legacy /deploy
 
-FROM node:26-alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f
+FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb
 WORKDIR /app
 # The backend resolves the frontend as ../../frontend/dist from its own dist,
 # so the deployed tree keeps the workspace layout.
