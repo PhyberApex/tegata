@@ -39,7 +39,7 @@
   "devDependencies": {
     "@nestjs/cli": "12.0.15",
     "@nestjs/testing": "12.6.3",
-    "@swc/core": "1.16.22",
+    "@swc/core": "1.16.30",
     "@types/better-sqlite3": "9.6.0",
     "@types/cookie-parser": "^1.4.10",
     "@types/express": "5.0.6",
