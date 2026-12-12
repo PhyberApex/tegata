@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.1.4](https://github.com/PhyberApex/tegata/compare/v2.1.3...v2.1.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency helmet to v8.3.1 ([#255](https://github.com/PhyberApex/tegata/issues/255)) ([9673bed](https://github.com/PhyberApex/tegata/commit/9673bed9c91faf93d045f59645118b0e206412c4))
+* **deps:** update dependency js-yaml to v5.5.1 ([#248](https://github.com/PhyberApex/tegata/issues/248)) ([69d513f](https://github.com/PhyberApex/tegata/commit/69d513f2d1bf339b90d99f59e8904b56d1bd5db3))
+* **deps:** update dependency nodemailer to v10.6.4 ([#252](https://github.com/PhyberApex/tegata/issues/252)) ([9591d84](https://github.com/PhyberApex/tegata/commit/9591d84b5dcd1b414ae704f007da97b9efb73112))
+* **deps:** update dependency nodemailer to v10.6.5 ([#256](https://github.com/PhyberApex/tegata/issues/256)) ([87a4361](https://github.com/PhyberApex/tegata/commit/87a4361039d2da4168ff6906a16050d6307e22cd))
+* **deps:** update node.js to 86e5f87 ([#247](https://github.com/PhyberApex/tegata/issues/247)) ([7d9342e](https://github.com/PhyberApex/tegata/commit/7d9342e7b15ea8609a58dc455e7961c26fba6443))
+
 ## [2.1.3](https://github.com/PhyberApex/tegata/compare/v2.1.2...v2.1.3) (2026-12-06)
 
 
