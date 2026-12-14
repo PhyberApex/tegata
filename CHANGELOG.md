@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.1.4](https://github.com/PhyberApex/tegata/compare/v2.1.3...v2.1.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency helmet to v8.3.1 ([#255](https://github.com/PhyberApex/tegata/issues/255)) ([9673bed](https://github.com/PhyberApex/tegata/commit/9673bed9c91faf93d045f59645118b0e206412c4))
+* **deps:** update dependency helmet to v9 ([#257](https://github.com/PhyberApex/tegata/issues/257)) ([1b9c2e6](https://github.com/PhyberApex/tegata/commit/1b9c2e65fa37b4b315ec82c321404af2c7dcdda7))
+* **deps:** update dependency js-yaml to v5.5.1 ([#248](https://github.com/PhyberApex/tegata/issues/248)) ([69d513f](https://github.com/PhyberApex/tegata/commit/69d513f2d1bf339b90d99f59e8904b56d1bd5db3))
+* **deps:** update dependency js-yaml to v5.6.0 ([#259](https://github.com/PhyberApex/tegata/issues/259)) ([8ea2c2d](https://github.com/PhyberApex/tegata/commit/8ea2c2ddddb0977939139053cb6ebde267792153))
+* **deps:** update dependency nodemailer to v10.6.4 ([#252](https://github.com/PhyberApex/tegata/issues/252)) ([9591d84](https://github.com/PhyberApex/tegata/commit/9591d84b5dcd1b414ae704f007da97b9efb73112))
+* **deps:** update dependency nodemailer to v10.6.5 ([#256](https://github.com/PhyberApex/tegata/issues/256)) ([87a4361](https://github.com/PhyberApex/tegata/commit/87a4361039d2da4168ff6906a16050d6307e22cd))
+* **deps:** update dependency nodemailer to v10.6.6 ([#258](https://github.com/PhyberApex/tegata/issues/258)) ([5909a44](https://github.com/PhyberApex/tegata/commit/5909a44ae8644627efc4ba918c21e43ed39d93dc))
+* **deps:** update dependency vue-router to v5.7.0 ([#262](https://github.com/PhyberApex/tegata/issues/262)) ([3c16d5f](https://github.com/PhyberApex/tegata/commit/3c16d5f8c4ae98c08a2ab892c0dfdc6c64641d08))
+* **deps:** update node.js to 86e5f87 ([#247](https://github.com/PhyberApex/tegata/issues/247)) ([7d9342e](https://github.com/PhyberApex/tegata/commit/7d9342e7b15ea8609a58dc455e7961c26fba6443))
+
 ## [2.1.3](https://github.com/PhyberApex/tegata/compare/v2.1.2...v2.1.3) (2026-12-06)
 
 
