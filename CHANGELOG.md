@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.1.5](https://github.com/PhyberApex/tegata/compare/v2.1.4...v2.1.5) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency argon2 to v0.45.3 ([#266](https://github.com/PhyberApex/tegata/issues/266)) ([2c1789b](https://github.com/PhyberApex/tegata/commit/2c1789b07c2cdda91e0b14fe8d8875ad88a0397d))
+* **deps:** update dependency nodemailer to v10.6.7 ([#269](https://github.com/PhyberApex/tegata/issues/269)) ([b9c1a7a](https://github.com/PhyberApex/tegata/commit/b9c1a7a8bc73e5be8a5bdcf255208e814a15fa58))
+* **deps:** update dependency vue-router to v5.7.1 ([#264](https://github.com/PhyberApex/tegata/issues/264)) ([5d45259](https://github.com/PhyberApex/tegata/commit/5d45259fc88153a7f11722c21a2ee824c047e9e1))
+* **deps:** update node.js to 5f34ae8 ([#271](https://github.com/PhyberApex/tegata/issues/271)) ([892ce4b](https://github.com/PhyberApex/tegata/commit/892ce4be16932e475b0b102a5b1e143eab86a788))
+* **deps:** update node.js to df75aad ([#268](https://github.com/PhyberApex/tegata/issues/268)) ([f3c22c1](https://github.com/PhyberApex/tegata/commit/f3c22c184296e5c77caf926d5d804f0fafbb528f))
+
 ## [2.1.4](https://github.com/PhyberApex/tegata/compare/v2.1.3...v2.1.4) (2026-12-14)
 
 
