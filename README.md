@@ -354,6 +354,10 @@ either role.
 | Integrity | `GET /api/users/database-integrity`, `POST /api/users/database-integrity/accept-baseline` |
 | Infra | `GET /api/health`, `GET /api/status` (a user/invite summary for a dashboard widget; 404 unless `STATUS_ENDPOINT_TOKEN` is set), `GET /metrics`, `GET/POST /api/control/log-level` |
 
+## Author
+
+Made by [Janis Walliser (PhyberApex)](https://phyberapex.de).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
