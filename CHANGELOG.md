@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.1.6](https://github.com/PhyberApex/tegata/compare/v2.1.5...v2.1.6) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @nestjs/serve-static to v12.1.2 ([#295](https://github.com/PhyberApex/tegata/issues/295)) ([88e33f2](https://github.com/PhyberApex/tegata/commit/88e33f24b3355eed7a905c418425a56f4aee941e))
+* **deps:** update dependency js-yaml to v5.6.1 ([#288](https://github.com/PhyberApex/tegata/issues/288)) ([45669ab](https://github.com/PhyberApex/tegata/commit/45669ab860de0b5562a7422b76bbb3df959d2e5e))
+* **deps:** update dependency nodemailer to v10.6.10 ([#293](https://github.com/PhyberApex/tegata/issues/293)) ([fe587bf](https://github.com/PhyberApex/tegata/commit/fe587bfae2b57dbf5ddad2f50c89bcb4e3442b06))
+* **deps:** update dependency nodemailer to v10.6.11 ([#296](https://github.com/PhyberApex/tegata/issues/296)) ([af5771d](https://github.com/PhyberApex/tegata/commit/af5771d4645075cd86df59754f225091b20f056c))
+* **deps:** update dependency nodemailer to v10.6.8 ([#289](https://github.com/PhyberApex/tegata/issues/289)) ([696d3b0](https://github.com/PhyberApex/tegata/commit/696d3b0c5ab9fd28be378e1484cbe93d4047ee23))
+* **deps:** update dependency vue to v3.5.48 ([#284](https://github.com/PhyberApex/tegata/issues/284)) ([cdb2466](https://github.com/PhyberApex/tegata/commit/cdb2466f851cd6f024174a68b7a420c27f14574d))
+* **deps:** update dependency vue-router to v5.7.5 ([#282](https://github.com/PhyberApex/tegata/issues/282)) ([4ee5c9e](https://github.com/PhyberApex/tegata/commit/4ee5c9e386d2b7424ba30eee64eaeeeb618596dd))
+* **deps:** update dependency vue-router to v5.7.6 ([#286](https://github.com/PhyberApex/tegata/issues/286)) ([e97aaba](https://github.com/PhyberApex/tegata/commit/e97aabaee171f87bd306ddcd04936608b2476a93))
+* **deps:** update nest monorepo ([#297](https://github.com/PhyberApex/tegata/issues/297)) ([826ba4b](https://github.com/PhyberApex/tegata/commit/826ba4bfbd78c21696972de4c657d8d8c7f64099))
+* **deps:** update nest monorepo to v12.7.3 ([#287](https://github.com/PhyberApex/tegata/issues/287)) ([a3a8c4a](https://github.com/PhyberApex/tegata/commit/a3a8c4a286dbdb5cdfa63d74aeb6cfb81173ef44))
+* **deps:** update nest monorepo to v12.7.4 ([#294](https://github.com/PhyberApex/tegata/issues/294)) ([309955e](https://github.com/PhyberApex/tegata/commit/309955eb3f7a14dd1c38bcc52afc650b8d2257f6))
+
 ## [2.1.5](https://github.com/PhyberApex/tegata/compare/v2.1.4...v2.1.5) (2026-12-20)
 
 
