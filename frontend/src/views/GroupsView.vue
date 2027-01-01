@@ -69,8 +69,7 @@ const accessTarget = ref('')
 const accessPreview = ref<AccessPreviewResponse | null>(null)
 
 const normalizedAccessPreview = computed<AccessPreviewResponse>(() =>
-  accessPreview.value ?? { available: false, reason: 'Access preview could not be loaded.', guardedGroups: [] },
-)
+  accessPreview.value ?? { available: false, reason: 'Access preview could not be loaded.', guardedGroups: [] })
 const groupAccess = computed(() => computeEffectiveAccess(normalizedAccessPreview.value, [accessTarget.value]))
 const configNotes = computed(() => accessPreview.value?.available
   ? accessPreview.value.configNotes
@@ -79,17 +78,14 @@ const configNotes = computed(() => accessPreview.value?.available
 const currentMembers = computed(() =>
   users.value
     .filter(u => u.groups.includes(membersTarget.value))
-    .sort((a, b) => a.username.localeCompare(b.username)),
-)
+    .sort((a, b) => a.username.localeCompare(b.username)))
 /** A membership change is in flight or waiting on one of its confirmations. */
 const membershipBusy = computed(() =>
-  modalAction.loading.value || accessDiffConfirm.show.value || enabledCountConfirm.show.value,
-)
+  modalAction.loading.value || accessDiffConfirm.show.value || enabledCountConfirm.show.value)
 const availableToAdd = computed(() =>
   users.value
     .filter(u => !u.groups.includes(membersTarget.value))
-    .sort((a, b) => a.username.localeCompare(b.username)),
-)
+    .sort((a, b) => a.username.localeCompare(b.username)))
 
 function memberCount(name: string): number {
   return users.value.filter(u => u.groups.includes(name)).length
