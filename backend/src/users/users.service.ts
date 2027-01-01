@@ -66,9 +66,9 @@ function malformedUserProblem(user: unknown): string | null {
  * Baseline Hash has ever been recorded (fresh install). Once a row exists, a missing file is unreadable just
  * like a permission error, a parse failure, or a file that parses without a `users` mapping.
  */
-type DatabaseReadResult
-  = | { readable: true, db: UsersDatabase }
-    | UnreadableUsersDatabase
+type DatabaseReadResult =
+  | { readable: true, db: UsersDatabase }
+  | UnreadableUsersDatabase
 
 /**
  * Why the Authelia Users Database is unreadable, as a content-free category — `reason` carries the detail
@@ -244,8 +244,7 @@ export class UsersService implements OnModuleInit {
   private emailTakenIn(db: UsersDatabase, email: string, exceptUsername?: string): boolean {
     const wanted = normalizeEmail(email)
     return wanted !== '' && Object.entries(db.users).some(([username, user]) =>
-      username !== exceptUsername && normalizeEmail(user.email) === wanted,
-    )
+      username !== exceptUsername && normalizeEmail(user.email) === wanted)
   }
 
   private findUserOrThrow(db: UsersDatabase, username: string): AutheliaUser {
@@ -448,8 +447,7 @@ export class UsersService implements OnModuleInit {
   /** Guarded Groups that `before` has ≥1 enabled member of but `after` has none — never a group already empty. */
   private computeEmptiedGroups(before: Record<string, AutheliaUser>, after: Record<string, AutheliaUser>): string[] {
     return this.guardedGroups.filter(group =>
-      this.countEnabledGroupMembers(before, group) > 0 && this.countEnabledGroupMembers(after, group) === 0,
-    )
+      this.countEnabledGroupMembers(before, group) > 0 && this.countEnabledGroupMembers(after, group) === 0)
   }
 
   /** Applies a hypothetical update to one user without touching the real database, for guard checks. */

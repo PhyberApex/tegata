@@ -30,8 +30,7 @@ const enabledCountConfirm = useEnabledCountConfirm()
 const modalAction = useModalAction()
 
 const normalizedAccessPreview = computed<AccessPreviewResponse>(() =>
-  accessPreview.value ?? { available: false, reason: 'Access preview could not be loaded.', guardedGroups: [] },
-)
+  accessPreview.value ?? { available: false, reason: 'Access preview could not be loaded.', guardedGroups: [] })
 
 // Modal states
 const showCreateModal = ref(false)
@@ -64,8 +63,7 @@ const togglingUsername = ref<string | null>(null)
 
 const outstandingResetToken = computed(() => outstandingResetTokenFor(resetTokens.value, resetLinkTarget.value))
 const outstandingTokenExpired = computed(() =>
-  outstandingResetToken.value !== null && new Date(outstandingResetToken.value.expires_at) <= new Date(),
-)
+  outstandingResetToken.value !== null && new Date(outstandingResetToken.value.expires_at) <= new Date())
 
 const editEffectiveAccess = computed(() => computeEffectiveAccess(normalizedAccessPreview.value, editForm.value.groups))
 
@@ -98,8 +96,7 @@ onMounted(loadData)
 
 const resetEmailDelivery = useEmailDeliveryPolling(loadData, () => resetTokens.value)
 const outstandingResetEmailPending = computed(() =>
-  outstandingResetToken.value !== null && resetEmailDelivery.isPending(outstandingResetToken.value),
-)
+  outstandingResetToken.value !== null && resetEmailDelivery.isPending(outstandingResetToken.value))
 
 function openCreate() {
   createForm.value = {

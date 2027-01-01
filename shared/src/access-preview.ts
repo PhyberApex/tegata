@@ -19,13 +19,13 @@ export interface GroupAccessPreview {
   notes: string[]
 }
 
-export type ConfigNoteKind
-  = | 'open-default-policy'
-    | 'shadowed-policy'
-    | 'unreferenced-policy'
-    | 'open-policy'
-    | 'shared-open-policy'
-    | 'stale-acknowledgment'
+export type ConfigNoteKind =
+  | 'open-default-policy'
+  | 'shadowed-policy'
+  | 'unreferenced-policy'
+  | 'open-policy'
+  | 'shared-open-policy'
+  | 'stale-acknowledgment'
 
 export interface ConfigNote {
   kind: ConfigNoteKind
@@ -34,6 +34,6 @@ export interface ConfigNote {
   message: string
 }
 
-export type AccessPreviewResponse
-  = | { available: true, previews: GroupAccessPreview[], configNotes: ConfigNote[], guardedGroups: string[] }
-    | { available: false, reason: string, guardedGroups: string[] }
+export type AccessPreviewResponse =
+  | { available: true, previews: GroupAccessPreview[], configNotes: ConfigNote[], guardedGroups: string[] }
+  | { available: false, reason: string, guardedGroups: string[] }

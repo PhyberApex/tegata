@@ -35,16 +35,13 @@ const createForm = ref<CreateInviteForm>({
 })
 
 const activeInvites = computed(() =>
-  invites.value.filter(i => !i.used_by && new Date(i.expires_at) > new Date()),
-)
+  invites.value.filter(i => !i.used_by && new Date(i.expires_at) > new Date()))
 
 const usedInvites = computed(() =>
-  invites.value.filter(i => i.used_by),
-)
+  invites.value.filter(i => i.used_by))
 
 const expiredInvites = computed(() =>
-  invites.value.filter(i => !i.used_by && new Date(i.expires_at) <= new Date()),
-)
+  invites.value.filter(i => !i.used_by && new Date(i.expires_at) <= new Date()))
 
 async function loadData() {
   error.value = ''

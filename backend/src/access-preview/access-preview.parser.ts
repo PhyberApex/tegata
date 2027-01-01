@@ -184,13 +184,13 @@ interface RuleAttributes {
   placeholderDomains: string[]
 }
 
-type RuleClassification
-  = | { kind: 'skip' }
-    | { kind: 'deny', domains: string[], groups: string[] | undefined, notedGroups: string[] }
-    | { kind: 'placeholder', domains: string[], literalDomains: string[], policy: string }
-    | { kind: 'everyone', domains: string[], policy: string }
-    | { kind: 'modeled', domains: string[], groups: string[], policy: string }
-    | { kind: 'unparsed', groups: string[] }
+type RuleClassification =
+  | { kind: 'skip' }
+  | { kind: 'deny', domains: string[], groups: string[] | undefined, notedGroups: string[] }
+  | { kind: 'placeholder', domains: string[], literalDomains: string[], policy: string }
+  | { kind: 'everyone', domains: string[], policy: string }
+  | { kind: 'modeled', domains: string[], groups: string[], policy: string }
+  | { kind: 'unparsed', groups: string[] }
 
 function parseRuleAttributes(rule: AccessRule): RuleAttributes {
   const domains = asStringArray(rule.domain)

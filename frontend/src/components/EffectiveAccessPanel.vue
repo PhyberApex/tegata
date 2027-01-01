@@ -11,8 +11,7 @@ const props = withDefaults(defineProps<{
 })
 
 const isEmpty = computed(() =>
-  props.result.available && !props.result.domains.length && !props.result.oidcClients.length && !props.result.notes.length,
-)
+  props.result.available && !props.result.domains.length && !props.result.oidcClients.length && !props.result.notes.length)
 
 const domainItems = computed(() => !props.result.available
   ? []

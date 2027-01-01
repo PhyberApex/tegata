@@ -13,12 +13,12 @@ export interface EffectiveAccessNote {
   note: string
 }
 
-export type EffectiveAccessResult
-  = | { available: true, domains: EffectiveDomainGrant[], oidcClients: EffectiveOidcClientGrant[], notes: EffectiveAccessNote[] }
-    | { available: false, reason: string }
+export type EffectiveAccessResult =
+  | { available: true, domains: EffectiveDomainGrant[], oidcClients: EffectiveOidcClientGrant[], notes: EffectiveAccessNote[] }
+  | { available: false, reason: string }
 
-export type EffectiveAccessDiffResult
-  = | {
+export type EffectiveAccessDiffResult =
+  | {
     available: true
     addedDomains: EffectiveDomainGrant[]
     removedDomains: EffectiveDomainGrant[]

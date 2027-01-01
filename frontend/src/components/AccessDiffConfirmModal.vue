@@ -25,25 +25,21 @@ function grantItems(side: 'added' | 'removed', domains: EffectiveDomainGrant[], 
 const added = computed(() =>
   props.diff.available
     ? grantItems('added', props.diff.addedDomains, props.diff.addedOidcClients)
-    : [],
-)
+    : [])
 const removed = computed(() =>
   props.diff.available
     ? grantItems('removed', props.diff.removedDomains, props.diff.removedOidcClients)
-    : [],
-)
+    : [])
 const noteItems = computed<AccessDiffItem[]>(() =>
   props.diff.available
     ? props.notes.map((entry, index) => ({ key: `note-${entry.group}-${index}`, label: entry.note, group: entry.group }))
-    : [],
-)
+    : [])
 
 const isNoOp = computed(() =>
   props.diff.available
   && !added.value.length
   && !removed.value.length
-  && !props.emptiedGroups.length,
-)
+  && !props.emptiedGroups.length)
 
 const confirmLabel = computed(() => {
   if (props.loading)
